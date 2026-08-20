@@ -1,0 +1,364 @@
+# 🧠 CareMind
+
+### Sistema de Agendamento de Teleconsultas com Psicólogos
+
+O **CareMind** é um sistema desenvolvido com o objetivo de facilitar a conexão entre **pacientes e psicólogos**, permitindo a busca de profissionais por especialidade, agendamento de teleconsultas, gerenciamento de horários, lembretes automáticos e avaliações.
+
+O projeto busca oferecer uma experiência **simples, acessível, segura e organizada**, reduzindo a necessidade de agendamentos manuais por mensagens e auxiliando os profissionais na administração de suas agendas.
+
+---
+
+## 👥 Integrantes
+
+| Integrante           |     RA |
+| -------------------- | -----: |
+| **Lavinia Gonzales** | 077955 |
+| **Samuel Fonseca**   | 179017 |
+| **Nicolas Mendes**   | 185664 |
+| **Gabriel Soares**   | 077905 |
+
+---
+
+## 🎯 Objetivo do Projeto
+
+O principal objetivo do CareMind é desenvolver uma plataforma que facilite o processo de agendamento de consultas psicológicas online.
+
+O sistema pretende solucionar problemas como:
+
+* Dificuldade para encontrar psicólogos por especialidade;
+* Agendamentos realizados manualmente por WhatsApp ou mensagens;
+* Esquecimento de consultas;
+* Falta de organização da agenda dos profissionais;
+* Dificuldade dos administradores em acompanhar usuários e agendamentos.
+
+---
+
+## 👤 Personas
+
+### 👩‍⚕️ Dra. Ana — Psicóloga
+
+Psicóloga que deseja organizar sua agenda e aumentar sua visibilidade profissional.
+
+**Objetivos:**
+
+* Organizar sua agenda online;
+* Divulgar suas especializações;
+* Reduzir faltas de pacientes;
+* Automatizar o processo de agendamento.
+
+**Principais frustrações:**
+
+* Perder tempo realizando agendamentos manualmente;
+* Pacientes que faltam sem avisar;
+* Dificuldade para administrar horários.
+
+---
+
+### 👨 Lucas — Paciente
+
+Paciente que deseja encontrar rapidamente um profissional adequado às suas necessidades.
+
+**Objetivos:**
+
+* Encontrar psicólogos por especialidade;
+* Agendar consultas rapidamente;
+* Receber lembretes das sessões;
+* Escolher profissionais com base em avaliações.
+
+**Principais frustrações:**
+
+* Dificuldade para encontrar profissionais confiáveis;
+* Necessidade de entrar em contato manualmente;
+* Esquecimento de horários.
+
+---
+
+### 👩‍💼 Marina — Administradora
+
+Responsável pelo gerenciamento e acompanhamento da plataforma.
+
+**Objetivos:**
+
+* Gerenciar profissionais cadastrados;
+* Monitorar agendamentos;
+* Garantir a segurança da plataforma;
+* Acompanhar indicadores e relatórios.
+
+**Principais frustrações:**
+
+* Falta de controle sobre usuários;
+* Problemas técnicos sem monitoramento;
+* Dificuldade para validar profissionais.
+
+---
+
+## ⚙️ Funcionalidades
+
+O sistema possui os seguintes requisitos funcionais:
+
+### RF01 — Cadastro de profissionais
+
+Permite cadastrar profissionais com informações pessoais e suas respectivas especializações.
+
+### RF02 — Busca por especialidade
+
+Permite que pacientes encontrem psicólogos de acordo com suas especialidades.
+
+### RF03 — Agendamento de consultas
+
+Permite que pacientes realizem o agendamento de teleconsultas diretamente pela plataforma.
+
+### RF04 — Lembretes automáticos
+
+Envia lembretes para reduzir o número de faltas às consultas.
+
+### RF05 — Cancelamento e reagendamento
+
+Permite cancelar ou alterar o horário de uma consulta conforme as regras da plataforma.
+
+### RF06 — Visualização da agenda
+
+Permite que psicólogos visualizem e organizem seus horários de atendimento.
+
+### RF07 — Avaliação dos profissionais
+
+Permite que pacientes avaliem os profissionais após a realização da consulta.
+
+---
+
+## 🔒 Requisitos Não Funcionais
+
+| Código    | Requisito                                                                             |
+| --------- | ------------------------------------------------------------------------------------- |
+| **RNF01** | O sistema deve ser responsivo e funcionar em computadores e dispositivos móveis.      |
+| **RNF02** | O sistema deve garantir segurança e privacidade dos dados dos usuários.               |
+| **RNF03** | O sistema deve possuir alta disponibilidade, permitindo acesso durante 24 horas.      |
+| **RNF04** | A interface deve ser simples, intuitiva e acessível aos diferentes perfis de usuário. |
+
+---
+
+## 🖥️ Principais Telas
+
+O projeto contempla inicialmente três interfaces principais:
+
+### 📅 Tela de Agendamento — Paciente
+
+Permite ao paciente:
+
+* Buscar profissionais;
+* Filtrar por especialidade;
+* Visualizar horários disponíveis;
+* Escolher uma data e horário;
+* Confirmar o agendamento;
+* Visualizar suas consultas.
+
+### 👩‍⚕️ Agenda do Dia — Psicólogo
+
+Permite ao profissional:
+
+* Visualizar consultas do dia;
+* Consultar informações dos pacientes;
+* Gerenciar horários;
+* Visualizar sua agenda;
+* Acompanhar consultas agendadas.
+
+### 📊 Painel de Controle — Administrador
+
+Permite ao administrador:
+
+* Gerenciar usuários;
+* Gerenciar profissionais;
+* Monitorar agendamentos;
+* Acompanhar informações da plataforma;
+* Consultar indicadores e relatórios.
+
+---
+
+## 🏗️ Modelagem do Sistema
+
+Durante o desenvolvimento foram utilizadas diferentes abordagens de modelagem.
+
+### Visão Estruturada
+
+Foram utilizados:
+
+* DFD de nível 0;
+* DFD de nível 1;
+* Dicionário de dados.
+
+A visão estruturada permite representar os **processos e fluxos de informações** existentes no sistema.
+
+### Visão Orientada a Objetos
+
+O modelo orientado a objetos contempla classes como:
+
+* `Usuario`
+* `Paciente`
+* `Psicologo`
+* `Consulta`
+* `Avaliacao`
+* `Administrador`
+
+Também foram considerados conceitos de:
+
+* Encapsulamento;
+* Herança;
+* Associação entre objetos;
+* Responsabilidades das classes.
+
+---
+
+## 🛠️ Ferramentas Utilizadas
+
+| Ferramenta             | Utilização                                  |
+| ---------------------- | ------------------------------------------- |
+| **draw.io**            | Criação de diagramas e modelos              |
+| **Visual Studio Code** | Desenvolvimento e documentação              |
+| **Git / GitHub**       | Versionamento e colaboração                 |
+| **MySQL Workbench**    | Modelagem e gerenciamento do banco de dados |
+| **PlantUML**           | Modelagem UML                               |
+| **Postman**            | Testes de APIs                              |
+
+---
+
+## 🗂️ Estrutura do Projeto
+
+```text
+CareMind/
+│
+├── README.md
+│
+├── docs/
+│   ├── requisitos/
+│   ├── personas/
+│   ├── entrevistas/
+│   ├── modelagem/
+│   └── documentacao/
+│
+├── diagramas/
+│   ├── dfd_nivel_0/
+│   ├── dfd_nivel_1/
+│   └── diagrama_classes/
+│
+├── src/
+│   ├── backend/
+│   └── frontend/
+│
+├── database/
+│   ├── schema.sql
+│   └── inserts.sql
+│
+└── tests/
+    └── ...
+```
+
+---
+
+## 🔄 Fluxo Principal do Sistema
+
+O fluxo básico de utilização do CareMind pode ser representado da seguinte maneira:
+
+```text
+Paciente
+   │
+   ▼
+Busca por especialidade
+   │
+   ▼
+Visualização dos psicólogos
+   │
+   ▼
+Escolha do profissional
+   │
+   ▼
+Visualização dos horários
+   │
+   ▼
+Agendamento da consulta
+   │
+   ▼
+Confirmação
+   │
+   ▼
+Lembrete automático
+   │
+   ▼
+Teleconsulta
+   │
+   ▼
+Avaliação do profissional
+```
+
+---
+
+## 🔐 Segurança
+
+A segurança é um dos requisitos fundamentais do CareMind.
+
+O sistema deverá considerar:
+
+* Autenticação dos usuários;
+* Controle de acesso de acordo com o perfil;
+* Proteção das informações pessoais;
+* Controle de permissões;
+* Armazenamento seguro das credenciais;
+* Proteção dos dados relacionados às consultas.
+
+Como o sistema envolve informações relacionadas à saúde mental, a proteção e a privacidade dos dados devem ser tratadas como requisitos prioritários durante a implementação.
+
+---
+
+## 🚀 Evoluções Futuras
+
+Como possíveis evoluções do projeto, podem ser adicionados:
+
+* 💬 Chat entre paciente e psicólogo;
+* 📹 Integração com plataforma de videoconferência;
+* 💳 Pagamento online das consultas;
+* 📱 Aplicativo mobile;
+* 🔔 Notificações via WhatsApp;
+* 📈 Dashboard avançado para psicólogos;
+* ⭐ Sistema de avaliações mais completo;
+* 📊 Relatórios administrativos;
+* 🔐 Autenticação em dois fatores;
+* 📅 Integração com Google Calendar.
+
+---
+
+## 📚 Documentação Acadêmica
+
+Este repositório também contém os materiais produzidos durante o desenvolvimento acadêmico do projeto, incluindo:
+
+* Personas;
+* Roteiro de entrevistas;
+* Requisitos funcionais;
+* Requisitos não funcionais;
+* Protótipos;
+* DFD nível 0;
+* DFD nível 1;
+* Dicionário de dados;
+* Diagrama de classes;
+* Comparação entre paradigma estruturado e orientado a objetos.
+
+---
+
+## 📌 Status do Projeto
+
+**🚧 Em desenvolvimento — Projeto acadêmico**
+
+O CareMind encontra-se em fase de modelagem e desenvolvimento, podendo receber novas funcionalidades e melhorias ao longo das próximas etapas do projeto.
+
+---
+
+## 👥 Equipe
+
+Desenvolvido por:
+
+**Lavinia Gonzales**
+**Samuel Fonseca**
+**Nicolas Mendes**
+**Gabriel Soares**
+
+---
+
+> 🧠 **CareMind — Tecnologia para tornar o acesso à psicologia mais simples, organizado e acessível.**
